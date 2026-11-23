@@ -22,7 +22,7 @@ Technology and project-management leader with **30+ years of experience** across
 
 ## 🏆 Selected Professional Impact
 
-- Led governance and execution of an **$84M annual investment program** at CNT EP, covering 5 programs, 14 projects and 141 contracts.
+- Led governance and execution of an **$84M annual investment program** at CNT EP, covering 5 programs, 16 projects and 104 contracts.
 - Helped bring a stalled **$27.7M transport network expansion project** to completion after a nine-year period.
 - Led a rural connectivity initiative reaching **87,000 inhabitants across 30 communities**, using existing network assets.
 - Directed a Business Impact Analysis covering **600+ processes**, avoiding more than **$600,000** in external consulting fees.
