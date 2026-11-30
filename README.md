@@ -44,13 +44,15 @@ The following repositories demonstrate analytical, technical and project-deliver
 
 ## 🗂️ Experience Highlights
 
-- **CNT EP — Implementation Project Director**, Aug 2023–Present
+- **CNT EP — Digital Transformation & Inclusion Project Coordinator**, Sep 2026–Present
+- **CNT EP — Implementation Project Director**, Aug 2023–Sep 2026
 - **CNT EP — Corporate Risk Manager**, Dec 2021–Aug 2023
 - **SBA Communications — Program Manager**, Jan 2018–Jul 2020
 - **Amdocs — PMO Manager**, Sep 2013–Oct 2015
 - **Nokia Siemens Networks - Network Planning & Optimization Project Manager**, Dec 2012-Sep 2013
-- **Telefónica — Network Operations Manager**, Mar 2005–Feb 2012
-- **BellSouth — Lead Switching Engineer**, Mar 1997–Mar 2005
+- **Telefónica — Network Operations Manager**, Apr 2009–Feb 2012
+- **BellSouth — Lead Switching Engineer**, Mar 2005-Apr 2009
+- **BellSouth — Senior Switching Engineer**, Oct 1997–Mar 2005
 - **Porta Cellular - Public Payphone National Manager**, Aug 1994-Jan 1997
 
 For complete role descriptions, dates and achievements, see the [Professional CV](https://fmunoz333.github.io/fernando-munoz-cv/).
