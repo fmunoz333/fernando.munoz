@@ -51,7 +51,7 @@ The following repositories demonstrate analytical, technical and project-deliver
 - **Amdocs — PMO Manager**, Sep 2013–Oct 2015
 - **Nokia Siemens Networks - Network Planning & Optimization Project Manager**, Dec 2012-Sep 2013
 - **Telefónica — Network Operations Manager**, Apr 2009–Feb 2012
-- **BellSouth — Lead Switching Engineer**, Mar 2005-Apr 2009
+- **Telefónica — Lead Switching Engineer**, Mar 2005-Apr 2009
 - **BellSouth — Senior Switching Engineer**, Oct 1997–Mar 2005
 - **Porta Cellular - Public Payphone National Manager**, Aug 1994-Jan 1997
 
