@@ -1,6 +1,6 @@
 # Fernando Muñoz Rivadeneira
 
-## Data Analyst | Project & Program Manager | Technology & Operations Leader
+## Project & Program Manager | Data Analyst | Technology & Operations Leader
 
 Technology and project-management leader with **30+ years of experience** across telecommunications, IT infrastructure, PMO governance, operational improvement, risk management, and business intelligence. I combine technical depth, PMP-led delivery discipline, and data analytics to turn complex operational and project information into clear management decisions.
 
